@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="app">
+
+    <section class="player-card">
+
+        <header>
+            <div>
+                <small>NOW PLAYING</small>
+                <h1>Music Player</h1>
+            </div>
+            <button id="clearBtn">Clear</button>
+        </header>
+
+        <div class="artwork-container">
+            <img id="artwork" alt="Album artwork">
+        </div>
+
+        <div class="song-info">
+            <h2 id="title">No Song Selected</h2>
+            <p id="artist">Add a song to begin</p>
+        </div>
+
+        <audio id="audio"></audio>
+
+        <div class="progress-area">
+            <span id="currentTime">0:00</span>
+            <input id="progress" type="range" min="0" max="100" value="0">
+            <span id="duration">0:00</span>
+        </div>
+
+        <div class="controls">
+            <button id="shuffleBtn">🔀</button>
+            <button id="prevBtn">⏮</button>
+            <button id="playBtn" class="play">▶</button>
+            <button id="nextBtn">⏭</button>
+            <button id="repeatBtn">🔁</button>
+        </div>
+
+        <div class="volume">
+            <button id="muteBtn">🔊</button>
+            <input id="volume" type="range" min="0" max="1" step=".01" value="1">
+            <span id="volumeValue">100%</span>
+        </div>
+
+        <label class="upload">
+            ＋ Add Songs
+            <input id="fileInput" type="file" accept="audio/*" multiple>
+        </label>
+
+        <p id="status"></p>
+
+    </section>
+
+
+    <section class="playlist-card">
+
+        <header>
+            <div>
+                <small>YOUR MUSIC</small>
+                <h2>Playlist</h2>
+            </div>
+            <span id="songCount">0 songs</span>
+        </header>
+
+        <div id="playlist"></div>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
